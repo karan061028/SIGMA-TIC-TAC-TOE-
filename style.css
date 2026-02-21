@@ -1,0 +1,154 @@
+/* *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* Theme Variables */
+:root {
+    --bg-color: linear-gradient(135deg, #1e3c72, #2a5298);
+    --box-color: #ffffff;
+    --text-color: #ffffff;
+    --btn-bg: #000000;
+    --btn-text: #ffffff;
+    --mark-color: #b0413e;
+}
+
+body.dark {
+    --bg-color: linear-gradient(135deg, #000000, #434343);
+    --box-color: #222;
+    --text-color: #f1f1f1;
+    --btn-bg: #ffffff;
+    --btn-text: #000000;
+    --mark-color: #ff4d4d;   /* Bright red for O & X */
+}
+
+
+/* Body */
+body{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    font-family: 'Poppins', sans-serif;
+    background: var(--bg-color);
+    color: var(--text-color);
+    transition: 0.4s ease;
+}
+
+h1{
+    margin-bottom:15px;
+}
+
+/* Theme buttons */
+#theme-toggle{
+    padding:8px 15px;
+    border:none;
+    border-radius:8px;
+    margin-bottom:10px;
+    cursor:pointer;
+}
+
+.theme-options{
+    display:flex;
+    gap:10px;
+    margin-bottom:15px;
+}
+
+.theme-options button{
+    padding:5px 10px;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+/* Scoreboard */
+.score-board{
+    display:flex;
+    gap:40px;
+    margin-bottom:15px;
+    font-size:1.2rem;
+}
+
+/* Game Grid */
+.game{
+    width:60vmin;
+    height:60vmin;
+    display:grid;
+    grid-template-columns: repeat(3,1fr);
+    gap:12px;
+}
+
+/* Boxes */
+/* Default mark color */
+.box {
+    font-size: 6vmin;
+    border: none;
+    border-radius: 12px;
+    background: var(--box-color);
+    cursor: pointer;
+    transition: 0.3s ease;
+    color: var(--mark-color);
+     transition: all 0.3s ease;
+}
+
+/* Glow effect only in dark mode */
+body.dark .box {
+    text-shadow: 0 0 8px #ff4d4d,
+                 0 0 15px #ff0000,
+                 0 0 25px #ff0000;
+}
+
+
+
+.box:hover{
+    transform:scale(1.05);
+}
+
+body.dark .box:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 10px #ff4d4d,
+                0 0 20px #ff0000,
+                0 0 30px #ff0000;
+}
+
+
+/* Buttons */
+#reset-btn, #new-btn, #theme-toggle {
+    margin-top:15px;
+    padding:10px 20px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    background: var(--btn-bg);
+    color: var(--btn-text);
+}
+
+
+/* Message */
+.msg-container{
+    margin-bottom:10px;
+    animation: popup 0.3s ease;
+}
+
+.hide{
+    display:none;
+}
+
+/* Popup animation */
+@keyframes popup{
+    from{transform:scale(0.5); opacity:0;}
+    to{transform:scale(1); opacity:1;}
+}
+
+/* Mobile */
+@media(max-width:600px){
+    .game{
+        width:90vw;
+        height:90vw;
+    }
+    .box{
+        font-size:8vw;
+    }
+} */
